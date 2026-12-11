@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "axiomtext": "workspace:*",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "peerDependencies": {
     "axiomtext": "workspace:^",
