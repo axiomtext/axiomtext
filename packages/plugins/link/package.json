@@ -34,7 +34,7 @@
     "prosemirror-state": "^1.4.4",
     "prosemirror-commands": "^1.7.2",
     "prosemirror-inputrules": "^1.7.0",
-    "prosemirror-transform": "^1.10.0"
+    "prosemirror-transform": "^1.12.8"
   },
   "devDependencies": {
     "@axiomtext/view": "workspace:*",

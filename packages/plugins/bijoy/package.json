@@ -32,9 +32,9 @@
     "@axiomtext/convert": "workspace:*",
     "@axiomtext/core": "workspace:*",
     "@axiomtext/i18n": "workspace:*",
-    "prosemirror-history": "^1.5.2",
+    "prosemirror-history": "^1.5.3",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-view": "^1.43.0"
+    "prosemirror-view": "^1.44.2"
   },
   "devDependencies": {
     "@axiomtext/view": "workspace:*",
