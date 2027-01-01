@@ -35,14 +35,14 @@
   "dependencies": {
     "@axiomtext/core": "workspace:*",
     "@axiomtext/i18n": "workspace:*",
-    "prosemirror-model": "^1.25.13",
+    "prosemirror-model": "^1.26.0",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-transform": "^1.10.0",
-    "prosemirror-view": "^1.43.0"
+    "prosemirror-transform": "^1.14.0",
+    "prosemirror-view": "^1.46.0"
   },
   "devDependencies": {
     "@axiomtext/view": "workspace:*",
     "@axiomtext/test-utils": "workspace:*",
-    "prosemirror-history": "^1.5.2"
+    "prosemirror-history": "^1.5.3"
   }
 }
