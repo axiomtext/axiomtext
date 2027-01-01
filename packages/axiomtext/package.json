@@ -74,7 +74,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "katex": "^0.19.1",
+    "katex": "^0.19.4",
     "lucide": "^1.77.0",
     "markdown-it": "^14.3.3",
     "mathlive": "^0.111.4",

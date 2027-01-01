@@ -28,7 +28,7 @@
     "@axiomtext/plugin-table": "workspace:*",
     "@axiomtext/ui": "workspace:*",
     "@axiomtext/view": "workspace:*",
-    "katex": "^0.19.1",
+    "katex": "^0.19.4",
     "lucide": "^1.77.0"
   },
   "devDependencies": {
