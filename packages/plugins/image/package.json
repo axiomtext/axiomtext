@@ -30,10 +30,10 @@
   },
   "dependencies": {
     "@axiomtext/core": "workspace:*",
-    "prosemirror-model": "^1.25.13",
+    "prosemirror-model": "^1.26.0",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-commands": "^1.7.2",
-    "prosemirror-view": "^1.43.0"
+    "prosemirror-commands": "^1.7.3",
+    "prosemirror-view": "^1.46.0"
   },
   "devDependencies": {
     "@axiomtext/test-utils": "workspace:*",

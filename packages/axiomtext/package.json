@@ -78,18 +78,18 @@
     "lucide": "^1.77.0",
     "markdown-it": "^14.3.3",
     "mathlive": "^0.111.4",
-    "prosemirror-commands": "^1.7.2",
+    "prosemirror-commands": "^1.7.3",
     "prosemirror-dropcursor": "^1.8.2",
     "prosemirror-gapcursor": "^1.4.0",
-    "prosemirror-history": "^1.5.2",
+    "prosemirror-history": "^1.5.3",
     "prosemirror-inputrules": "^1.7.0",
     "prosemirror-keymap": "^1.2.3",
-    "prosemirror-model": "^1.25.13",
+    "prosemirror-model": "^1.26.0",
     "prosemirror-schema-list": "^1.6.1",
     "prosemirror-state": "^1.4.4",
     "prosemirror-tables": "^1.8.5",
-    "prosemirror-transform": "^1.10.0",
-    "prosemirror-view": "^1.43.0"
+    "prosemirror-transform": "^1.14.0",
+    "prosemirror-view": "^1.46.0"
   },
   "devDependencies": {
     "@axiomtext/convert": "workspace:*",

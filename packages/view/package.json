@@ -30,12 +30,12 @@
   },
   "dependencies": {
     "@axiomtext/core": "workspace:*",
-    "prosemirror-model": "^1.25.13",
+    "prosemirror-model": "^1.26.0",
     "prosemirror-state": "^1.4.4",
-    "prosemirror-view": "^1.43.0",
-    "prosemirror-history": "^1.5.2",
+    "prosemirror-view": "^1.46.0",
+    "prosemirror-history": "^1.5.3",
     "prosemirror-keymap": "^1.2.3",
-    "prosemirror-commands": "^1.7.2",
+    "prosemirror-commands": "^1.7.3",
     "prosemirror-inputrules": "^1.7.0",
     "prosemirror-dropcursor": "^1.8.2",
     "prosemirror-gapcursor": "^1.4.0"
